@@ -1,0 +1,64 @@
+{
+  "product": "EntregaJá",
+  "platform": "Desktop",
+  "canvas": "1440x900",
+  "palette": {
+    "brand_primary": {
+      "hex": "#163A5F",
+      "usage": "Ação primária, títulos e navegação."
+    },
+    "brand_secondary": {
+      "hex": "#0B6F69",
+      "usage": "Destaques positivos, marca e elementos de apoio."
+    },
+    "accent_attention": {
+      "hex": "#A65300",
+      "usage": "Pendências e avisos; sempre acompanhado de rótulo textual."
+    },
+    "background": {
+      "hex": "#F3F6F9",
+      "usage": "Fundo geral das telas."
+    },
+    "surface": {
+      "hex": "#FFFFFF",
+      "usage": "Cartões, tabelas e formulários."
+    },
+    "text_primary": {
+      "hex": "#172B3A",
+      "usage": "Textos principais."
+    },
+    "text_secondary": {
+      "hex": "#506273",
+      "usage": "Textos auxiliares e descrições."
+    },
+    "border": {
+      "hex": "#D8E1E8",
+      "usage": "Divisórias, contornos de campos e cartões."
+    },
+    "success": {
+      "hex": "#176B45",
+      "usage": "Entregue, ativo e concluído; acompanhado por texto/ícone."
+    },
+    "danger": {
+      "hex": "#9B2638",
+      "usage": "Erros e alertas críticos; acompanhado por texto."
+    },
+    "info": {
+      "hex": "#163A5F",
+      "usage": "Status informativo e links."
+    }
+  },
+  "typography": {
+    "family": "Inter, Arial, sans-serif",
+    "body": "16px",
+    "label": "14px",
+    "section_title": "20–24px",
+    "line_height": "1.5"
+  },
+  "controls": {
+    "input_height": "44px",
+    "button_height": "42px",
+    "minimum_click_target": "44x44px",
+    "corner_radius": "8px"
+  }
+}
