@@ -2,3 +2,6 @@ target/
 nbproject/private/
 *.class
 *.log
+
+# Configuracao local do MySQL
+/src/main/resources/db.properties
